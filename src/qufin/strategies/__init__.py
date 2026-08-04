@@ -5,6 +5,15 @@ from .cointegration_pairs import (
     PairsBacktestResult,
     PairsParams,
 )
+from .flat_pattern_reversal import (
+    FlatKind,
+    FlatPattern,
+    FlatPatternReversalStrategy,
+    FlatReversalParams,
+    ReversalSetup,
+    TopStructure,
+    Trendline,
+)
 from .garch_vol_target import (
     GARCHVolTargetParams,
     GARCHVolTargetResult,
@@ -69,6 +78,14 @@ __all__ = [
     "TSMOMParams",
     "TSMOMResult",
     "TSMOMTrainResult",
+    # Flat-pattern reversal
+    "FlatPatternReversalStrategy",
+    "FlatReversalParams",
+    "ReversalSetup",
+    "TopStructure",
+    "FlatPattern",
+    "FlatKind",
+    "Trendline",
     # Hull Suite — indicator
     "wma",
     "hma",

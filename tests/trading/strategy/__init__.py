@@ -1,0 +1,1 @@
+"""Strategy-adapter tests."""
