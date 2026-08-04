@@ -61,6 +61,7 @@ python -m cProfile -s time <script>     # profile a script
 | `microstructure/` | Trade classification, spread estimators, price impact, order flow, VPIN/PIN. |
 | `wyckoff/` | Wyckoff-method analysis: swings, trading ranges, climax/spring events, phase classifier (rule-based + HMM), point-and-figure. |
 | `timeseries/` | ARIMA, GARCH family (`garch/`: garch/egarch/gjr/ewma/dcc), `cointegration/` (Engle-Granger, Johansen, VECM), Kalman/state-space, stationarity, realized vol, fractal/long-memory, regime detection. |
+| `volatility/` | Implied-volatility structure: term structure (slope, roll yield, constant maturity, curve PCA), level regimes, variance risk premium, vol cones, lag-safe feature frames. Complements the *realized* vol tools in `timeseries/`. See `docs/volatility.md`. |
 | `markov/` | Markov chains, higher-order chains, HMM, Gaussian HMM. |
 | `models/` | Stochastic models: OU process, spread models. |
 | `options/` | Black-Scholes `pricing`, `greeks`, implied vol (`iv`), and `gex/` (gamma-exposure profile, flip point, walls). |
